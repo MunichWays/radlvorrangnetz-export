@@ -1,6 +1,6 @@
 # radlvorrangnetz-export
 
-Erzeugt jede Woche automatisch die Karten-Dateien des MunichWays
+Erzeugt jede Woche automatisch die München-Karten des MunichWays
 RadlVorrang-Netzes und Dateien mit nützlichen Orten (POIs) für die MunichWays App.
 Teil der [MunichWays-Übersicht](https://github.com/MunichWays).
 
